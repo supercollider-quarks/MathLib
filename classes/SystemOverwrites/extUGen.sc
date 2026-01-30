@@ -1,5 +1,5 @@
 + UGen {
-	thresh2 { |function, adverb|
-		^this * (this.abs >= function)
+	thresh2 { |thresh, adverb|
+		^this * (this.abs >= thresh)
 	}
 }
